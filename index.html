@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Indian Family Salon | Modern Unisex &amp; Family Salon in Bhopal</title>
+  <meta name="description" content="Indian Family Salon in Bhopal — Hygienic, welcoming unisex salon for Men, Women, and Kids. Haircuts, beard grooming, gentle kids' cuts, skin &amp; spa rituals. Book seamlessly online." />
+
+  <!-- Custom Copper Salon Shears & Botanical Arch Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F1A17'/%3E%3Cpath d='M16 50 V28 A16 16 0 0 1 48 28 V50' fill='none' stroke='%23C47D56' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M25 22 L39 42 M39 22 L25 42' stroke='%23C47D56' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='45' r='3.5' fill='none' stroke='%23C47D56' stroke-width='1.8'/%3E%3Ccircle cx='40' cy='45' r='3.5' fill='none' stroke='%23C47D56' stroke-width='1.8'/%3E%3Ccircle cx='32' cy='11' r='2' fill='%23C47D56'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#1F1A17',
+            alabaster: '#FAF8F5',
+            copper: {
+              DEFAULT: '#C47D56',
+              dark: '#A86440',
+              soft: '#E8CBB9',
+            },
+            sage: {
+              DEFAULT: '#6E7F71',
+              light: '#EBF0EC',
+            },
+            charcoal: '#3D3835',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            warm: '0 16px 40px -16px rgba(31, 26, 23, 0.12)',
+            copper: '0 10px 26px -8px rgba(196, 125, 86, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      background-color: #FAF8F5;
+      color: #1F1A17;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-tap-highlight-color: rgba(196, 125, 86, 0.2);
+    }
+
+    h1, h2, h3, .font-serif {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Prevent iOS Safari auto-zoom on form inputs */
+    input, select, textarea {
+      font-size: 16px !important;
+    }
+
+    /* Hide scrollbar for swipeable horizontal rails */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* Warm salon fallback gradient */
+    .salon-fallback {
+      background: linear-gradient(135deg, #1F1A17 0%, #3A2E28 55%, #7E513A 100%);
+    }
+
+    /* Active states for tabs and pills */
+    .cat-tab.active {
+      background-color: #1F1A17;
+      color: #FAF8F5;
+      border-color: #1F1A17;
+      font-weight: 600;
+    }
+
+    .service-toggle.added {
+      background-color: #6E7F71;
+      color: #FAF8F5;
+      border-color: #6E7F71;
+    }
+
+    .guest-pill.active, .date-pill.active, .time-pill.active {
+      background-color: #1F1A17;
+      color: #FAF8F5;
+      border-color: #1F1A17;
+      font-weight: 600;
+    }
+
+    /* Safe-area padding for sticky mobile summary bar */
+    .safe-bottom {
+      padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.28s ease forwards;
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-espresso antialiased selection:bg-copper/25">
+
+  <!-- =========================================================
+       1. STICKY GLASS NAVBAR
+  ========================================================== -->
+  <header class="sticky top-0 z-40 bg-espresso/95 backdrop-blur-md text-alabaster border-b border-copper/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Custom Inline SVG Logo (Shears & Botanical Arch in Warm Copper) + Wordmark -->
+        <a href="#top" class="flex items-center gap-3 min-h-[48px] group focus:outline-none">
+          <svg viewBox="0 0 64 64" class="w-10 h-10 sm:w-11 sm:h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" aria-hidden="true">
+            <!-- Botanical Arch -->
+            <path d="M14 52 V28 A18 18 0 0 1 50 28 V52" fill="none" stroke="#C47D56" stroke-width="1.8" stroke-linecap="round" />
+            <!-- Delicate Botanical Leaves on Arch -->
+            <path d="M14 34 C9 32 9 27 14 27 M50 34 C55 32 55 27 50 27" fill="none" stroke="#C47D56" stroke-width="1.3" stroke-linecap="round" />
+            <circle cx="32" cy="10" r="1.8" fill="#C47D56" />
+            <!-- Minimalist Salon Shears -->
+            <path d="M25 22 L38 41 M39 22 L26 41" stroke="#C47D56" stroke-width="1.9" stroke-linecap="round" />
+            <circle cx="24" cy="44.5" r="3.4" fill="none" stroke="#C47D56" stroke-width="1.7" />
+            <circle cx="40" cy="44.5" r="3.4" fill="none" stroke="#C47D56" stroke-width="1.7" />
+            <circle cx="32" cy="31.5" r="1.1" fill="#FAF8F5" />
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-serif text-lg sm:text-xl font-semibold tracking-[0.14em] text-alabaster leading-none">INDIAN FAMILY</span>
+            <span class="text-[9px] sm:text-[10px] tracking-[0.3em] text-copper font-semibold uppercase mt-1">Unisex Salon</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-alabaster/85" aria-label="Main Navigation">
+          <a href="#services" class="hover:text-copper transition-colors py-2">Services</a>
+          <a href="#combos" class="hover:text-copper transition-colors py-2">Family Combos</a>
+          <a href="#gallery" class="hover:text-copper transition-colors py-2">Gallery</a>
+          <button type="button" id="nav-my-bookings-btn" class="inline-flex items-center gap-1.5 hover:text-copper transition-colors py-2 cursor-pointer">
+            <span>My Bookings</span>
+            <span id="nav-bookings-badge" class="hidden px-1.5 py-0.5 rounded-full bg-copper text-espresso text-[10px] font-bold leading-none">0</span>
+          </button>
+          <button type="button" id="nav-bag-btn" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-copper text-alabaster font-semibold text-sm hover:bg-copper-dark transition-colors shadow-copper cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span>Booking Bag (<span class="bag-count">0</span>)</span>
+          </button>
+        </nav>
+
+        <!-- Mobile Right Actions -->
+        <div class="flex lg:hidden items-center gap-2">
+          <button type="button" id="mobile-bag-btn" class="inline-flex items-center gap-1.5 px-3.5 min-h-[44px] rounded-full bg-copper text-alabaster font-semibold text-xs shadow-copper active:scale-95 transition-transform cursor-pointer">
+            <span>Bag</span>
+            <span class="px-1.5 py-0.5 rounded-full bg-espresso text-alabaster text-[10px] font-bold bag-count">0</span>
+          </button>
+          <button type="button" id="drawer-open-btn" aria-label="Open Navigation Menu" class="w-11 h-11 rounded-xl flex items-center justify-center text-alabaster hover:bg-white/10 active:scale-95 transition-all cursor-pointer">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-OVER NAVIGATION DRAWER -->
+  <div id="nav-drawer-backdrop" class="fixed inset-0 z-50 bg-espresso/70 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300 lg:hidden"></div>
+  <aside id="nav-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-[84%] max-w-[330px] bg-espresso text-alabaster shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col lg:hidden">
+    <div class="p-5 border-b border-alabaster/10 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <svg viewBox="0 0 64 64" class="w-9 h-9 shrink-0" aria-hidden="true">
+          <path d="M14 52 V28 A18 18 0 0 1 50 28 V52" fill="none" stroke="#C47D56" stroke-width="2" stroke-linecap="round" />
+          <path d="M25 22 L38 41 M39 22 L26 41" stroke="#C47D56" stroke-width="2" stroke-linecap="round" />
+          <circle cx="24" cy="44.5" r="3.4" fill="none" stroke="#C47D56" stroke-width="1.8" />
+          <circle cx="40" cy="44.5" r="3.4" fill="none" stroke="#C47D56" stroke-width="1.8" />
+        </svg>
+        <div>
+          <p class="font-serif text-base font-semibold tracking-[0.14em] text-alabaster leading-none">INDIAN FAMILY</p>
+          <p class="text-[8.5px] tracking-[0.28em] text-copper uppercase mt-1">Unisex Salon</p>
+        </div>
+      </div>
+      <button type="button" id="drawer-close-btn" aria-label="Close Menu" class="w-11 h-11 rounded-xl flex items-center justify-center text-alabaster/80 hover:bg-white/10 cursor-pointer">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <nav class="flex-1 overflow-y-auto px-4 py-5 space-y-1.5">
+      <a href="#services" class="nav-drawer-link flex items-center justify-between min-h-[52px] px-4 rounded-2xl text-base font-medium hover:bg-white/10"><span>Services &amp; Pricing</span><span class="text-copper">&rarr;</span></a>
+      <a href="#combos" class="nav-drawer-link flex items-center justify-between min-h-[52px] px-4 rounded-2xl text-base font-medium hover:bg-white/10"><span>Family Value Combos</span><span class="text-copper">&rarr;</span></a>
+      <a href="#gallery" class="nav-drawer-link flex items-center justify-between min-h-[52px] px-4 rounded-2xl text-base font-medium hover:bg-white/10"><span>Gallery &amp; Reviews</span><span class="text-copper">&rarr;</span></a>
+      <button type="button" id="drawer-my-bookings-btn" class="w-full flex items-center justify-between min-h-[52px] px-4 rounded-2xl text-base font-medium hover:bg-white/10 text-left cursor-pointer">
+        <span>My Bookings</span>
+        <span id="drawer-bookings-badge" class="px-2 py-0.5 rounded-full bg-copper/25 text-copper text-xs font-bold">0</span>
+      </button>
+      <a href="#visit-footer" class="nav-drawer-link flex items-center justify-between min-h-[52px] px-4 rounded-2xl text-base font-medium hover:bg-white/10"><span>Visit Us &amp; Callback</span><span class="text-copper">&rarr;</span></a>
+    </nav>
+
+    <div class="p-4 border-t border-alabaster/10 space-y-2.5 bg-white/[0.03]">
+      <button type="button" id="drawer-open-bag-btn" class="w-full min-h-[50px] rounded-full bg-copper text-alabaster font-bold text-sm cursor-pointer">
+        Open Booking Bag (<span class="bag-count">0</span>)
+      </button>
+      <p class="text-[11px] text-center text-alabaster/60">Bhopal, MP &bull; Open Daily 10:00 AM &ndash; 9:00 PM</p>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       2. WELCOMING HERO SECTION
+  ========================================================== -->
+  <section id="top" class="relative min-h-[82vh] sm:min-h-[86vh] flex items-center bg-espresso text-alabaster overflow-hidden">
+    <div class="absolute inset-0 salon-fallback">
+      <img
+        src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80"
+        alt="Bright, modern unisex hair and grooming salon interior at Indian Family Salon Bhopal"
+        class="w-full h-full object-cover object-center opacity-40"
+        onerror="this.style.display='none'"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-espresso/80 via-espresso/65 to-espresso"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 text-center">
+      <!-- Subtle Pill Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-alabaster/10 backdrop-blur-md border border-copper/45 text-xs sm:text-sm font-medium text-alabaster mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-copper"></span>
+        <span>Men &bull; Women &bull; Kids &bull; Hygienic &amp; Affordable &bull; Bhopal</span>
+      </div>
+
+      <h1 class="font-serif font-semibold text-alabaster leading-[1.1] tracking-tight max-w-4xl mx-auto" style="font-size: clamp(2.25rem, 5.8vw, 4.4rem);">
+        Great Hair &amp; Grooming for the <span class="italic text-copper font-normal">Whole Family.</span>
+      </h1>
+
+      <p class="mt-5 text-sm sm:text-base md:text-lg text-alabaster/80 max-w-2xl mx-auto leading-relaxed">
+        Effortless haircuts, sharp beard grooming, gentle kids' trims, and relaxing skin &amp; spa rituals—all under one clean, welcoming roof in Bhopal.
+      </p>
+
+      <!-- Dual On-Site CTAs -->
+      <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 max-w-md sm:max-w-none mx-auto">
+        <a href="#services" class="inline-flex items-center justify-center gap-2 min-h-[54px] px-8 rounded-full bg-copper text-alabaster font-bold text-sm sm:text-base hover:bg-copper-dark active:scale-[0.98] transition-all shadow-copper">
+          <span>Book Appointment</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="#combos" class="inline-flex items-center justify-center min-h-[54px] px-8 rounded-full border border-alabaster/35 text-alabaster font-semibold text-sm sm:text-base hover:border-copper hover:text-copper transition-all">
+          View Family Combos
+        </a>
+      </div>
+
+      <!-- Warm Trust Bar -->
+      <div class="mt-12 pt-7 border-t border-alabaster/15 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm text-alabaster/80">
+        <div class="flex items-center justify-center gap-2"><span class="text-copper">✓</span><span>Freshly Sanitized Tools Every Session</span></div>
+        <div class="flex items-center justify-center gap-2"><span class="text-copper">✓</span><span>Dedicated Men's, Women's &amp; Kids' Stylists</span></div>
+        <div class="flex items-center justify-center gap-2"><span class="text-copper">✓</span><span>Open All Days: 10:00 AM &ndash; 9:00 PM</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. INTERACTIVE SERVICE MENU WITH ON-SITE BOOKING BAG
+  ========================================================== -->
+  <section id="services" class="py-16 sm:py-24 bg-alabaster">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-9">
+        <span class="text-xs uppercase tracking-[0.24em] text-copper font-bold">Transparent Family Menu</span>
+        <h2 class="font-serif font-semibold text-espresso mt-2" style="font-size: clamp(1.9rem, 4.2vw, 3rem);">
+          Services &amp; Pricing
+        </h2>
+        <p class="text-sm sm:text-base text-charcoal/80 mt-2">
+          Tap <strong>Add to Booking</strong> on any service for yourself or your family, then pick your preferred slot inside the Booking Bag.
+        </p>
+      </div>
+
+      <!-- Swipeable Category Tabs -->
+      <div class="flex items-center sm:justify-center gap-2.5 overflow-x-auto no-scrollbar pb-3 mb-8 -mx-4 px-4 sm:mx-0 sm:px-0" role="tablist">
+        <button type="button" data-cat="women" class="cat-tab active shrink-0 min-h-[46px] px-5 rounded-full border border-espresso/15 bg-white text-espresso text-xs sm:text-sm font-medium transition-all cursor-pointer">
+          Women's Hair &amp; Beauty
+        </button>
+        <button type="button" data-cat="men" class="cat-tab shrink-0 min-h-[46px] px-5 rounded-full border border-espresso/15 bg-white text-espresso text-xs sm:text-sm font-medium transition-all cursor-pointer">
+          Men's Grooming
+        </button>
+        <button type="button" data-cat="kids" class="cat-tab shrink-0 min-h-[46px] px-5 rounded-full border border-espresso/15 bg-white text-espresso text-xs sm:text-sm font-medium transition-all cursor-pointer">
+          Kids' Cuts
+        </button>
+        <button type="button" data-cat="skin" class="cat-tab shrink-0 min-h-[46px] px-5 rounded-full border border-espresso/15 bg-white text-espresso text-xs sm:text-sm font-medium transition-all cursor-pointer">
+          Skin &amp; Spa
+        </button>
+      </div>
+
+      <!-- Dynamic Services Grid -->
+      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. FAMILY VALUE COMBOS SECTION
+  ========================================================== -->
+  <section id="combos" class="py-16 sm:py-24 bg-sage-light/60 border-y border-espresso/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.24em] text-sage font-bold">Together Saves More</span>
+        <h2 class="font-serif font-semibold text-espresso mt-2" style="font-size: clamp(1.9rem, 4.2vw, 3rem);">
+          Family Value Combos
+        </h2>
+        <p class="text-sm sm:text-base text-charcoal/80 mt-2">
+          Thoughtfully bundled grooming and pampering sessions designed for Bhopal families.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Combo 1 -->
+        <article class="bg-white rounded-[2rem] p-7 border border-espresso/10 shadow-warm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-copper">2 Guests</span>
+              <span class="text-xs font-medium text-charcoal bg-alabaster px-3 py-1 rounded-full">50 mins</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso">Father &amp; Son Grooming Combo</h3>
+            <p class="font-serif text-3xl font-bold text-espresso mt-2 mb-5">₹449</p>
+            <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7">
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Men's Haircut &amp; Wash</span></li>
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Beard Trim &amp; Shaping</span></li>
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Kids' Haircut (Under 12)</span></li>
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Relaxing Head Rinse</span></li>
+            </ul>
+          </div>
+          <button type="button" data-combo-id="combo-father-son" class="select-combo-btn w-full min-h-[50px] rounded-full border border-espresso text-espresso font-bold text-sm hover:bg-espresso hover:text-alabaster active:scale-[0.98] transition-all cursor-pointer">
+            Select Combo
+          </button>
+        </article>
+
+        <!-- Combo 2 (Highlighted) -->
+        <article class="bg-espresso text-alabaster rounded-[2rem] p-7 border-2 border-copper shadow-warm flex flex-col justify-between relative">
+          <span class="absolute -top-3.5 left-7 px-4 py-1 rounded-full bg-copper text-alabaster text-[10px] font-bold uppercase tracking-widest">
+            Family Favorite
+          </span>
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3 pt-1">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-copper">2 Guests</span>
+              <span class="text-xs font-medium text-alabaster/80 bg-white/10 px-3 py-1 rounded-full">75 mins</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-alabaster">Mother &amp; Daughter Pamper Day</h3>
+            <p class="font-serif text-3xl font-bold text-copper mt-2 mb-5">₹1,199</p>
+            <ul class="space-y-2.5 text-sm text-alabaster/85 mb-7">
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Women's Haircut &amp; Blowdry</span></li>
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Kids' / Teen Haircut &amp; Styling</span></li>
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Express Glow Cleanup</span></li>
+              <li class="flex gap-2.5"><span class="text-copper font-bold">✓</span><span>Conditioning Hair Mist</span></li>
+            </ul>
+          </div>
+          <button type="button" data-combo-id="combo-mother-daughter" class="select-combo-btn w-full min-h-[50px] rounded-full bg-copper text-alabaster font-bold text-sm hover:bg-copper-dark active:scale-[0.98] transition-all shadow-copper cursor-pointer">
+            Select Combo
+          </button>
+        </article>
+
+        <!-- Combo 3 -->
+        <article class="bg-white rounded-[2rem] p-7 border border-espresso/10 shadow-warm flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-sage">3 Guests</span>
+              <span class="text-xs font-medium text-charcoal bg-alabaster px-3 py-1 rounded-full">90 mins</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso">Weekend Family Refresh</h3>
+            <p class="font-serif text-3xl font-bold text-espresso mt-2 mb-5">₹1,599</p>
+            <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7">
+              <li class="flex gap-2.5"><span class="text-sage font-bold">✓</span><span>3 Haircuts with Wash &amp; Styling</span></li>
+              <li class="flex gap-2.5"><span class="text-sage font-bold">✓</span><span>1 Beard Trim or Eyebrow Shaping</span></li>
+              <li class="flex gap-2.5"><span class="text-sage font-bold">✓</span><span>1 Deep Nourishing Hair Spa or Detan Pack</span></li>
+              <li class="flex gap-2.5"><span class="text-sage font-bold">✓</span><span>Complimentary Herbal Tea &amp; Kids' Treats</span></li>
+            </ul>
+          </div>
+          <button type="button" data-combo-id="combo-weekend" class="select-combo-btn w-full min-h-[50px] rounded-full border border-espresso text-espresso font-bold text-sm hover:bg-espresso hover:text-alabaster active:scale-[0.98] transition-all cursor-pointer">
+            Select Combo
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. WHY FAMILIES TRUST US, GALLERY & REVIEWS
+  ========================================================== -->
+  <section id="gallery" class="py-16 sm:py-24 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- 4 Hygiene & Quality Highlights -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-xs uppercase tracking-[0.24em] text-copper font-bold">Our Promise</span>
+        <h2 class="font-serif font-semibold text-espresso mt-2" style="font-size: clamp(1.9rem, 4.2vw, 3rem);">
+          Why Bhopal Families Trust Us
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mb-16">
+        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-espresso/10 shadow-sm text-center">
+          <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage flex items-center justify-center mx-auto mb-3.5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-serif text-lg sm:text-xl font-semibold text-espresso">Sanitized Tools</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 mt-1.5">Hospital-grade sterilization and fresh towels for every single guest.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-espresso/10 shadow-sm text-center">
+          <div class="w-12 h-12 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mx-auto mb-3.5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"/></svg>
+          </div>
+          <h3 class="font-serif text-lg sm:text-xl font-semibold text-espresso">Experienced Stylists</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 mt-1.5">Trained specialists for women's cuts, men's fades, and skincare.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-espresso/10 shadow-sm text-center">
+          <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage flex items-center justify-center mx-auto mb-3.5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-serif text-lg sm:text-xl font-semibold text-espresso">Kid-Friendly Chairs</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 mt-1.5">Patient, gentle stylists who make children's haircuts fun and tear-free.</p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-5 sm:p-6 border border-espresso/10 shadow-sm text-center">
+          <div class="w-12 h-12 rounded-2xl bg-copper/15 text-copper flex items-center justify-center mx-auto mb-3.5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+          </div>
+          <h3 class="font-serif text-lg sm:text-xl font-semibold text-espresso">Branded Products</h3>
+          <p class="text-xs sm:text-sm text-charcoal/80 mt-1.5">100% genuine L'Oréal, Matrix, Schwarzkopf, and O3+ essentials.</p>
+        </div>
+      </div>
+
+      <!-- 4-Photo Salon & Styling Gallery -->
+      <div class="mb-16">
+        <div class="flex items-end justify-between mb-6">
+          <div>
+            <span class="text-xs uppercase tracking-[0.22em] text-copper font-bold">Inside Our Salon</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-espresso mt-1">Warm Space &amp; Craft</h3>
+          </div>
+          <p class="text-xs text-charcoal/70 hidden sm:block">Tap any photo to zoom</p>
+        </div>
+
+        <div id="gallery-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- 3 Bhopal Family Reviews -->
+      <div class="pt-12 border-t border-espresso/10">
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="text-xs uppercase tracking-[0.24em] text-sage font-bold">Happy Families</span>
+          <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1.5">Loved Across Bhopal</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <article class="bg-white p-6 rounded-3xl border border-espresso/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-copper text-sm mb-3">★★★★★</div>
+              <p class="text-sm text-charcoal/85 leading-relaxed">
+                "Took my 5-year-old son for our Father &amp; Son Grooming Combo. The staff was so patient with him, the tools were spotless, and both haircuts came out super neat."
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-espresso/10">
+              <p class="text-sm font-bold text-espresso">Rajesh &amp; Aarav Dubey</p>
+              <p class="text-xs text-charcoal/70">Arera Colony, Bhopal</p>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-3xl border border-espresso/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-copper text-sm mb-3">★★★★★</div>
+              <p class="text-sm text-charcoal/85 leading-relaxed">
+                "Finally a clean, polite unisex salon with honest pricing. My daughter and I booked the Mother &amp; Daughter Pamper Day online—zero wait time and a lovely blowdry!"
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-espresso/10">
+              <p class="text-sm font-bold text-espresso">Sunita Malviya</p>
+              <p class="text-xs text-charcoal/70">Kolar Road, Bhopal</p>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-3xl border border-espresso/10 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="text-copper text-sm mb-3">★★★★★</div>
+              <p class="text-sm text-charcoal/85 leading-relaxed">
+                "We visit every month for the Weekend Family Refresh. Very hygienic setup, genuine L'Oréal hair spa, and super friendly stylists who actually listen to what you want."
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-espresso/10">
+              <p class="text-sm font-bold text-espresso">Vikram &amp; Neha Saxena</p>
+              <p class="text-xs text-charcoal/70">Shahpura, Bhopal</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. VISIT US & FOOTER (WITH INLINE CALLBACK FORM)
+  ========================================================== -->
+  <footer id="visit-footer" class="bg-espresso text-alabaster/80 pt-16 pb-28 sm:pb-14 border-t border-copper/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-alabaster/10">
+        <!-- Brand & Details -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <svg viewBox="0 0 64 64" class="w-11 h-11 shrink-0" aria-hidden="true">
+              <path d="M14 52 V28 A18 18 0 0 1 50 28 V52" fill="none" stroke="#C47D56" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M25 22 L38 41 M39 22 L26 41" stroke="#C47D56" stroke-width="1.9" stroke-linecap="round" />
+              <circle cx="24" cy="44.5" r="3.4" fill="none" stroke="#C47D56" stroke-width="1.7" />
+              <circle cx="40" cy="44.5" r="3.4" fill="none" stroke="#C47D56" stroke-width="1.7" />
+            </svg>
+            <div>
+              <p class="font-serif text-xl font-semibold tracking-[0.14em] text-alabaster leading-none">INDIAN FAMILY</p>
+              <p class="text-[9px] tracking-[0.3em] text-copper font-semibold uppercase mt-1">Unisex Salon</p>
+            </div>
+          </div>
+          <p class="text-sm text-alabaster/70 max-w-sm leading-relaxed">
+            A modern, hygienic unisex salon crafted for men, women, and kids in Bhopal—combining skilled styling with warm family hospitality.
+          </p>
+          <div class="pt-2 space-y-1.5 text-sm text-alabaster/85">
+            <p><strong class="text-copper">Location:</strong> Bhopal, Madhya Pradesh</p>
+            <p><strong class="text-copper">Timings:</strong> Open Daily: 10:00 AM &ndash; 9:00 PM</p>
+            <p class="text-xs text-alabaster/60">Walk-Ins &amp; Prior Appointments Welcome</p>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-3 space-y-2.5">
+          <h4 class="text-xs uppercase tracking-[0.22em] text-copper font-bold">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#services" class="hover:text-copper transition-colors">Services &amp; Pricing</a></li>
+            <li><a href="#combos" class="hover:text-copper transition-colors">Family Value Combos</a></li>
+            <li><a href="#gallery" class="hover:text-copper transition-colors">Gallery &amp; Reviews</a></li>
+            <li><button type="button" id="footer-my-bookings-btn" class="hover:text-copper transition-colors cursor-pointer">My Saved Bookings</button></li>
+          </ul>
+        </div>
+
+        <!-- On-Site Request a Callback Mini-Form -->
+        <div class="lg:col-span-4 bg-white/[0.04] rounded-3xl p-6 border border-alabaster/10">
+          <h4 class="font-serif text-2xl font-semibold text-alabaster">Request a Callback</h4>
+          <p class="text-xs text-alabaster/65 mt-1 mb-4">Need help picking a family combo or group slot? Leave your details and our reception desk will call you back.</p>
+
+          <form id="callback-form" class="space-y-3" novalidate>
+            <input type="text" id="cb-name" placeholder="Your Name" required class="w-full min-h-[46px] px-4 rounded-xl bg-espresso/85 border border-alabaster/15 text-alabaster placeholder:text-alabaster/40 focus:outline-none focus:border-copper" />
+            <input type="tel" id="cb-phone" inputmode="numeric" placeholder="10-Digit Phone Number" required class="w-full min-h-[46px] px-4 rounded-xl bg-espresso/85 border border-alabaster/15 text-alabaster placeholder:text-alabaster/40 focus:outline-none focus:border-copper" />
+            <select id="cb-time" class="w-full min-h-[46px] px-4 rounded-xl bg-espresso/85 border border-alabaster/15 text-alabaster focus:outline-none focus:border-copper">
+              <option value="Morning (10 AM – 1 PM)">Preferred Time: Morning (10 AM – 1 PM)</option>
+              <option value="Afternoon (1 PM – 5 PM)">Preferred Time: Afternoon (1 PM – 5 PM)</option>
+              <option value="Evening (5 PM – 9 PM)">Preferred Time: Evening (5 PM – 9 PM)</option>
+            </select>
+            <p id="cb-error" class="hidden text-xs text-red-400">Please enter your name and a valid 10-digit phone number.</p>
+            <button type="submit" class="w-full min-h-[48px] rounded-full bg-copper text-alabaster font-bold text-sm hover:bg-copper-dark transition-colors cursor-pointer">
+              Request Callback
+            </button>
+          </form>
+
+          <div id="cb-success" class="hidden animate-fade-up p-4 rounded-2xl bg-sage/20 border border-sage/50 text-alabaster text-xs leading-relaxed space-y-1">
+            <p class="font-bold text-sm text-copper">✓ Callback Request Confirmed</p>
+            <p id="cb-success-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 text-center text-xs text-alabaster/50">
+        &copy; <span id="year"></span> Indian Family Salon, Bhopal. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       7. STICKY BOTTOM SERVICE BAG SUMMARY BAR
+  ========================================================== -->
+  <div id="sticky-bag-bar" class="hidden fixed bottom-0 left-0 right-0 sm:bottom-5 sm:left-1/2 sm:-translate-x-1/2 sm:max-w-xl z-40 bg-espresso text-alabaster border-t sm:border border-copper/45 sm:rounded-full px-4 sm:px-6 pt-3 safe-bottom sm:py-3 shadow-2xl">
+    <div class="flex items-center justify-between gap-3">
+      <div>
+        <p class="text-xs text-copper font-semibold uppercase tracking-wider">
+          <span class="bag-count">0</span> Service(s) &bull; <span id="bar-duration">0 mins</span>
+        </p>
+        <p class="font-serif text-xl font-bold text-alabaster leading-tight">
+          Est. Bill: <span id="bar-total">₹0</span>
+        </p>
+      </div>
+      <button type="button" id="bar-proceed-btn" class="min-h-[46px] px-6 rounded-full bg-copper text-alabaster font-bold text-xs sm:text-sm hover:bg-copper-dark active:scale-95 transition-all cursor-pointer">
+        Proceed to Book &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       8. SLIDE-OVER APPOINTMENT CHECKOUT DRAWER
+  ========================================================== -->
+  <div id="checkout-backdrop" class="fixed inset-0 z-50 bg-espresso/70 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300"></div>
+  <aside id="checkout-drawer" class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-alabaster text-espresso shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-5 bg-espresso text-alabaster flex items-center justify-between border-b border-copper/25">
+      <div>
+        <span class="text-[10px] uppercase tracking-[0.24em] text-copper font-bold">On-Site Booking</span>
+        <h3 class="font-serif text-2xl font-semibold text-alabaster leading-tight">Your Booking Bag</h3>
+      </div>
+      <button type="button" id="checkout-close-btn" aria-label="Close Checkout Drawer" class="w-11 h-11 rounded-xl flex items-center justify-center text-alabaster/80 hover:bg-white/10 cursor-pointer">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Scrollable Drawer Body -->
+    <div class="flex-1 overflow-y-auto p-5 space-y-6">
+      <!-- Empty State -->
+      <div id="checkout-empty" class="hidden text-center py-12 space-y-4">
+        <div class="w-14 h-14 rounded-full bg-sage-light text-sage flex items-center justify-center mx-auto text-xl font-bold">✂</div>
+        <h4 class="font-serif text-2xl font-semibold">Your Booking Bag is Empty</h4>
+        <p class="text-sm text-charcoal/80">Add haircuts, grooming services, or a family value combo to reserve your slot.</p>
+        <button type="button" id="empty-browse-btn" class="min-h-[46px] px-6 rounded-full bg-espresso text-alabaster font-semibold text-sm cursor-pointer">
+          Browse Services
+        </button>
+      </div>
+
+      <!-- Active Checkout Content -->
+      <div id="checkout-content" class="space-y-6">
+        <!-- Selected Services List -->
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-charcoal/80">Selected Services</h4>
+            <span id="drawer-summary-meta" class="text-xs font-semibold text-espresso"></span>
+          </div>
+          <div id="drawer-items-list" class="space-y-2.5"></div>
+          <div class="mt-3 pt-3 border-t border-espresso/10 flex items-center justify-between">
+            <span class="text-sm font-semibold text-charcoal/80">Estimated Bill (Pay at Salon)</span>
+            <span id="drawer-total-price" class="font-serif text-2xl font-bold text-espresso">₹0</span>
+          </div>
+        </div>
+
+        <!-- 1. Number of Guests Selector -->
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-charcoal/80 mb-2">1. Number of Guests *</label>
+          <div id="guest-pills" class="grid grid-cols-3 gap-2">
+            <button type="button" data-guests="1 Person" class="guest-pill active min-h-[44px] rounded-xl border border-espresso/15 bg-white text-xs font-medium text-espresso cursor-pointer">1 Person</button>
+            <button type="button" data-guests="2 People" class="guest-pill min-h-[44px] rounded-xl border border-espresso/15 bg-white text-xs font-medium text-espresso cursor-pointer">2 People</button>
+            <button type="button" data-guests="Family (3+)" class="guest-pill min-h-[44px] rounded-xl border border-espresso/15 bg-white text-xs font-medium text-espresso cursor-pointer">Family (3+)</button>
+          </div>
+        </div>
+
+        <!-- 2. Next 14 Days Date Picker -->
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-charcoal/80 mb-2">2. Select Date *</label>
+          <div id="date-pills-rail" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        </div>
+
+        <!-- 3. Time Slot Picker -->
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-charcoal/80 mb-2">3. Select Time Slot *</label>
+          <div id="time-pills-grid" class="grid grid-cols-3 gap-2"></div>
+        </div>
+
+        <!-- 4. Client Details Form -->
+        <form id="checkout-form" class="space-y-3.5" novalidate>
+          <div id="checkout-error" class="hidden p-3.5 rounded-2xl bg-red-50 border border-red-200 text-red-800 text-xs font-medium"></div>
+
+          <div>
+            <label for="co-name" class="block text-xs font-bold uppercase tracking-wider text-charcoal/80 mb-1.5">Full Name *</label>
+            <input type="text" id="co-name" autocomplete="name" placeholder="e.g., Amit Verma" required class="w-full min-h-[48px] px-4 rounded-xl bg-white border border-espresso/15 text-espresso focus:outline-none focus:border-copper" />
+          </div>
+
+          <div>
+            <label for="co-phone" class="block text-xs font-bold uppercase tracking-wider text-charcoal/80 mb-1.5">10-Digit Phone Number *</label>
+            <input type="tel" id="co-phone" inputmode="numeric" autocomplete="tel" placeholder="e.g., 9876543210" required class="w-full min-h-[48px] px-4 rounded-xl bg-white border border-espresso/15 text-espresso focus:outline-none focus:border-copper" />
+          </div>
+
+          <div>
+            <label for="co-note" class="block text-xs font-bold uppercase tracking-wider text-charcoal/80 mb-1.5">Stylist / Note (Optional)</label>
+            <input type="text" id="co-note" placeholder="e.g., Bringing 6-year-old son, prefer side-by-side chairs" class="w-full min-h-[48px] px-4 rounded-xl bg-white border border-espresso/15 text-espresso focus:outline-none focus:border-copper" />
+          </div>
+
+          <button type="submit" class="w-full min-h-[54px] rounded-full bg-copper text-alabaster font-bold text-sm sm:text-base hover:bg-copper-dark transition-colors shadow-copper cursor-pointer">
+            Confirm Appointment
+          </button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       9. ON-SITE CONFIRMED APPOINTMENT PASS MODAL
+  ========================================================== -->
+  <div id="pass-modal" class="hidden fixed inset-0 z-50 bg-espresso/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-alabaster text-espresso rounded-[2rem] max-w-md w-full p-6 sm:p-8 shadow-2xl border border-copper/40 animate-fade-up max-h-[90vh] overflow-y-auto">
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-full bg-sage-light text-sage flex items-center justify-center mx-auto mb-3 text-2xl font-bold">✓</div>
+        <span class="inline-block px-3.5 py-1 rounded-full bg-sage-light text-sage text-[11px] font-bold uppercase tracking-wider">
+          Confirmed &mdash; Pay at Salon
+        </span>
+        <h3 class="font-serif text-3xl font-semibold text-espresso mt-2">Appointment Pass</h3>
+        <p class="text-xs text-charcoal/80 mt-1">Booking ID: <strong id="pass-id" class="text-espresso"></strong></p>
+      </div>
+
+      <div class="mt-5 bg-white rounded-2xl p-4 sm:p-5 border border-espresso/10 space-y-2.5 text-sm">
+        <div class="flex justify-between gap-2 border-b border-espresso/10 pb-2"><span class="text-charcoal/75">Guest</span><span id="pass-name" class="font-bold text-right"></span></div>
+        <div class="flex justify-between gap-2 border-b border-espresso/10 pb-2"><span class="text-charcoal/75">Guests Count</span><span id="pass-guests" class="font-bold text-right"></span></div>
+        <div class="flex justify-between gap-2 border-b border-espresso/10 pb-2"><span class="text-charcoal/75">Date &amp; Time</span><span id="pass-datetime" class="font-bold text-right"></span></div>
+        <div class="border-b border-espresso/10 pb-2">
+          <span class="text-charcoal/75 block mb-1">Services</span>
+          <ul id="pass-services" class="text-xs font-semibold text-espresso space-y-1"></ul>
+        </div>
+        <div class="flex justify-between gap-2"><span class="text-charcoal/75">Estimated Total</span><span id="pass-total" class="font-serif text-xl font-bold text-espresso"></span></div>
+      </div>
+
+      <p class="mt-4 text-[11px] text-center text-charcoal/75">
+        <strong>Indian Family Salon</strong> &bull; Bhopal, Madhya Pradesh &bull; Open Daily 10:00 AM &ndash; 9:00 PM
+      </p>
+
+      <div class="mt-5 grid grid-cols-2 gap-2.5">
+        <button type="button" id="pass-view-all-btn" class="min-h-[48px] rounded-full border border-espresso/20 text-espresso font-semibold text-xs sm:text-sm hover:bg-sage-light cursor-pointer">
+          View My Bookings
+        </button>
+        <button type="button" id="pass-done-btn" class="min-h-[48px] rounded-full bg-espresso text-alabaster font-bold text-xs sm:text-sm hover:bg-copper cursor-pointer">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       10. MY BOOKINGS MODAL (LOCALSTORAGE)
+  ========================================================== -->
+  <div id="my-bookings-modal" class="hidden fixed inset-0 z-50 bg-espresso/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-alabaster text-espresso rounded-[2rem] max-w-lg w-full shadow-2xl border border-copper/35 overflow-hidden max-h-[88vh] flex flex-col animate-fade-up">
+      <div class="p-5 bg-espresso text-alabaster flex items-center justify-between">
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.24em] text-copper font-bold">Saved Passes</span>
+          <h3 class="font-serif text-2xl font-semibold">My Bookings</h3>
+        </div>
+        <button type="button" id="mb-close-btn" aria-label="Close My Bookings" class="w-10 h-10 rounded-xl flex items-center justify-center text-alabaster/80 hover:bg-white/10 cursor-pointer">✕</button>
+      </div>
+      <div id="mb-list" class="p-5 overflow-y-auto space-y-4 flex-1"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       11. GALLERY LIGHTBOX MODAL
+  ========================================================== -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-espresso/95 backdrop-blur-md flex flex-col justify-between" role="dialog" aria-modal="true">
+    <div class="flex items-center justify-between px-4 py-3 border-b border-alabaster/10">
+      <span id="lb-counter" class="text-xs font-bold text-copper bg-white/10 px-3 py-1 rounded-full">1 / 4</span>
+      <button type="button" id="lb-close" aria-label="Close Lightbox" class="w-11 h-11 rounded-full bg-white/10 text-alabaster flex items-center justify-center text-lg hover:bg-copper cursor-pointer">✕</button>
+    </div>
+    <div class="flex-1 relative flex items-center justify-center px-4 py-4">
+      <button type="button" id="lb-prev" aria-label="Previous Photo" class="absolute left-3 z-10 w-11 h-11 rounded-full bg-espresso/75 border border-alabaster/20 text-alabaster flex items-center justify-center text-xl hover:bg-copper cursor-pointer">‹</button>
+      <img id="lb-img" src="" alt="" class="max-h-[72vh] max-w-full rounded-2xl object-contain shadow-2xl" />
+      <button type="button" id="lb-next" aria-label="Next Photo" class="absolute right-3 z-10 w-11 h-11 rounded-full bg-espresso/75 border border-alabaster/20 text-alabaster flex items-center justify-center text-xl hover:bg-copper cursor-pointer">›</button>
+    </div>
+    <div class="p-4 text-center border-t border-alabaster/10">
+      <p id="lb-caption" class="font-serif text-xl text-alabaster"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: SERVICES, BAG, CHECKOUT, LOCALSTORAGE & MODALS
+  ========================================================== -->
+  <script>
+    const STORAGE_KEY = "indian_family_salon_bookings";
+
+    const SERVICES = [
+      // Women's Hair & Beauty
+      { id: "w1", cat: "women", name: "Women's Haircut & Blowdry", duration: 45, price: 499, desc: "Personalized cut, gentle shampoo wash, and smooth salon blowdry finish." },
+      { id: "w2", cat: "women", name: "Deep Nourishing Hair Spa", duration: 50, price: 799, desc: "Restorative conditioning mask with steam infusion and relaxing head massage." },
+      { id: "w3", cat: "women", name: "Root Touch-Up & Conditioning", duration: 60, price: 1099, desc: "Seamless ammonia-free root coverage followed by a gloss-sealing rinse." },
+      { id: "w4", cat: "women", name: "Keratin Smooth & Gloss", duration: 120, price: 3499, desc: "Long-lasting frizz control therapy for soft, shiny, easy-to-manage hair." },
+      { id: "w5", cat: "women", name: "Eyebrow Threading & Upper Lip", duration: 15, price: 90, desc: "Clean, gentle facial threading with soothing aloe gel finish." },
+      { id: "w6", cat: "women", name: "Party Blowdry & Curls", duration: 40, price: 649, desc: "Voluminous blowout or soft, bouncy curls styled for family occasions." },
+
+      // Men's Grooming
+      { id: "m1", cat: "men", name: "Men's Haircut & Wash", duration: 30, price: 200, desc: "Precision scissor or fade cut with refreshing shampoo wash and styling." },
+      { id: "m2", cat: "men", name: "Beard Trim & Shaping", duration: 20, price: 120, desc: "Sharp cheek and neckline sculpting with soothing post-trim balm." },
+      { id: "m3", cat: "men", name: "Classic Hot-Towel Shave", duration: 25, price: 180, desc: "Warm towel prep, rich lather shave, and cooling aftershave ritual." },
+      { id: "m4", cat: "men", name: "Men's Hair Color (Ammonia-Free)", duration: 45, price: 599, desc: "Natural-looking grey blending or full colour using gentle formulas." },
+      { id: "m5", cat: "men", name: "Head Massage & Wash", duration: 25, price: 250, desc: "Stress-relieving scalp and shoulder massage with nourishing oil and wash." },
+
+      // Kids' Cuts
+      { id: "k1", cat: "kids", name: "Kids' Haircut (Under 12)", duration: 25, price: 150, desc: "Friendly, patient haircut in our comfortable kid-friendly styling chairs." },
+      { id: "k2", cat: "kids", name: "Baby's First Trim (Gentle Care)", duration: 20, price: 180, desc: "Extra-gentle, calm first haircut tailored for toddlers and little ones." },
+      { id: "k3", cat: "kids", name: "Kids' Haircut & Fun Styling", duration: 30, price: 220, desc: "Neat cut paired with neat braids, waves, or party styling for special days." },
+      { id: "k4", cat: "kids", name: "Teen Haircut & Wash", duration: 30, price: 250, desc: "Trendy, easy-to-maintain cuts for school and college teens." },
+
+      // Skin & Spa
+      { id: "s1", cat: "skin", name: "Glow Cleanup", duration: 40, price: 599, desc: "Deep pore cleansing, gentle exfoliation, and brightening face pack." },
+      { id: "s2", cat: "skin", name: "Detan & Facial", duration: 60, price: 1199, desc: "Targeted sun-tan removal paired with a rejuvenating facial massage." },
+      { id: "s3", cat: "skin", name: "Fruit & Vitamin-C Radiance Facial", duration: 55, price: 999, desc: "Gentle botanical Vitamin-C therapy for fresh, even-toned skin." },
+      { id: "s4", cat: "skin", name: "Relaxing Foot & Calf Reflexology", duration: 35, price: 499, desc: "Warm towel soak and pressure-point massage to ease tired feet." },
+      { id: "s5", cat: "skin", name: "Classic Manicure & Pedicure", duration: 60, price: 899, desc: "Complete nail grooming, aromatic scrub, massage, and clean polish." }
+    ];
+
+    const COMBOS = [
+      { id: "combo-father-son", name: "Father & Son Grooming Combo", duration: 50, price: 449, defaultGuests: "2 People" },
+      { id: "combo-mother-daughter", name: "Mother & Daughter Pamper Day", duration: 75, price: 1199, defaultGuests: "2 People" },
+      { id: "combo-weekend", name: "Weekend Family Refresh (3 Guests)", duration: 90, price: 1599, defaultGuests: "Family (3+)" }
+    ];
+
+    const GALLERY = [
+      { caption: "Warm, Hygienic Unisex Styling Floor", img: "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80" },
+      { caption: "Precision Women's Haircuts & Blowdry", img: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=900&q=80" },
+      { caption: "Sharp Men's Grooming & Beard Care", img: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80" },
+      { caption: "Relaxing Skin & Facial Sanctuary", img: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=80" }
+    ];
+
+    const TIME_SLOTS = ["10:00 AM", "11:30 AM", "1:00 PM", "3:00 PM", "5:00 PM", "6:30 PM", "8:00 PM"];
+
+    // --- STATE ---
+    let bag = [];
+    let activeCategory = "women";
+    let selectedGuests = "1 Person";
+    let selectedDateLabel = "";
+    let selectedTimeSlot = TIME_SLOTS[0];
+    let lbIndex = 0;
+
+    // --- HELPERS ---
+    function formatINR(num) {
+      return "₹" + num.toLocaleString("en-IN");
+    }
+
+    function formatDuration(mins) {
+      if (mins < 60) return `${mins} mins`;
+      const h = Math.floor(mins / 60);
+      const m = mins % 60;
+      return m === 0 ? `${h} hr${h > 1 ? "s" : ""}` : `${h} hr ${m} mins`;
+    }
+
+    function loadSavedBookings() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function saveBookings(list) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      } catch {
+        // Gracefully ignore storage limits
+      }
+      updateBookingsBadges();
+    }
+
+    function updateBookingsBadges() {
+      const count = loadSavedBookings().length;
+      const navBadge = document.getElementById("nav-bookings-badge");
+      const drawerBadge = document.getElementById("drawer-bookings-badge");
+      if (count > 0) {
+        navBadge.textContent = count;
+        navBadge.classList.remove("hidden");
+      } else {
+        navBadge.classList.add("hidden");
+      }
+      drawerBadge.textContent = count;
+    }
+
+    // --- 1. MOBILE NAV DRAWER ---
+    const navDrawer = document.getElementById("nav-drawer");
+    const navBackdrop = document.getElementById("nav-drawer-backdrop");
+    function openNavDrawer() {
+      navBackdrop.classList.remove("hidden");
+      requestAnimationFrame(() => {
+        navBackdrop.classList.remove("opacity-0");
+        navDrawer.classList.remove("translate-x-full");
+      });
+      document.body.style.overflow = "hidden";
+    }
+    function closeNavDrawer() {
+      navBackdrop.classList.add("opacity-0");
+      navDrawer.classList.add("translate-x-full");
+      setTimeout(() => navBackdrop.classList.add("hidden"), 280);
+      document.body.style.overflow = "";
+    }
+    document.getElementById("drawer-open-btn").addEventListener("click", openNavDrawer);
+    document.getElementById("drawer-close-btn").addEventListener("click", closeNavDrawer);
+    navBackdrop.addEventListener("click", closeNavDrawer);
+    document.querySelectorAll(".nav-drawer-link").forEach(a => a.addEventListener("click", closeNavDrawer));
+    document.getElementById("drawer-open-bag-btn").addEventListener("click", () => {
+      closeNavDrawer();
+      openCheckoutDrawer();
+    });
+
+    // --- 2. SERVICES MENU & BAG ---
+    const servicesGrid = document.getElementById("services-grid");
+
+    function renderServices() {
+      const list = SERVICES.filter(s => s.cat === activeCategory);
+      servicesGrid.innerHTML = list.map(s => {
+        const inBag = bag.some(item => item.id === s.id);
+        return `
+          <article class="bg-white rounded-3xl p-5 sm:p-6 border border-espresso/10 shadow-sm hover:shadow-warm transition-shadow flex flex-col justify-between animate-fade-up">
+            <div>
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-serif text-xl sm:text-2xl font-semibold text-espresso leading-snug">${s.name}</h3>
+                <span class="font-serif text-xl sm:text-2xl font-bold text-espresso shrink-0">${formatINR(s.price)}</span>
+              </div>
+              <span class="inline-block mt-1.5 px-2.5 py-0.5 rounded-full bg-alabaster text-[11px] font-medium text-charcoal/80">
+                ${formatDuration(s.duration)}
+              </span>
+              <p class="text-sm text-charcoal/80 mt-2.5 leading-relaxed">${s.desc}</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-espresso/10 flex justify-end">
+              <button type="button" data-service-id="${s.id}" class="service-toggle ${inBag ? 'added' : ''} min-h-[44px] px-5 rounded-full border border-espresso/20 text-xs sm:text-sm font-semibold transition-all cursor-pointer">
+                ${inBag ? 'Added ✓' : 'Add to Booking'}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      servicesGrid.querySelectorAll(".service-toggle").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.serviceId;
+          const idx = bag.findIndex(i => i.id === id);
+          if (idx > -1) {
+            bag.splice(idx, 1);
+          } else {
+            const svc = SERVICES.find(s => s.id === id);
+            if (svc) bag.push({ id: svc.id, name: svc.name, duration: svc.duration, price: svc.price });
+          }
+          syncBagUI();
+        });
+      });
+    }
+
+    document.querySelectorAll(".cat-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".cat-tab").forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+        activeCategory = tab.dataset.cat;
+        renderServices();
+      });
+    });
+
+    // Family Combo Select -> Add to Bag, Auto-set Guest Count, Open Drawer
+    function setGuestSelection(label) {
+      selectedGuests = label;
+      document.querySelectorAll(".guest-pill").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.guests === label);
+      });
+    }
+
+    document.querySelectorAll(".select-combo-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const combo = COMBOS.find(c => c.id === btn.dataset.comboId);
+        if (combo) {
+          if (!bag.some(i => i.id === combo.id)) {
+            bag.push({ id: combo.id, name: combo.name, duration: combo.duration, price: combo.price });
+          }
+          setGuestSelection(combo.defaultGuests);
+          syncBagUI();
+          openCheckoutDrawer();
+        }
+      });
+    });
+
+    function syncBagUI() {
+      const totalItems = bag.length;
+      const totalMins = bag.reduce((sum, i) => sum + i.duration, 0);
+      const totalPrice = bag.reduce((sum, i) => sum + i.price, 0);
+
+      document.querySelectorAll(".bag-count").forEach(el => { el.textContent = totalItems; });
+      document.getElementById("bar-duration").textContent = formatDuration(totalMins);
+      document.getElementById("bar-total").textContent = formatINR(totalPrice);
+      document.getElementById("sticky-bag-bar").classList.toggle("hidden", totalItems === 0);
+
+      renderServices();
+      renderCheckoutDrawerItems();
+    }
+
+    // --- 3. SLIDE-OVER CHECKOUT DRAWER ---
+    const checkoutDrawer = document.getElementById("checkout-drawer");
+    const checkoutBackdrop = document.getElementById("checkout-backdrop");
+
+    function openCheckoutDrawer() {
+      renderCheckoutDrawerItems();
+      checkoutBackdrop.classList.remove("hidden");
+      requestAnimationFrame(() => {
+        checkoutBackdrop.classList.remove("opacity-0");
+        checkoutDrawer.classList.remove("translate-x-full");
+      });
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeCheckoutDrawer() {
+      checkoutBackdrop.classList.add("opacity-0");
+      checkoutDrawer.classList.add("translate-x-full");
+      setTimeout(() => checkoutBackdrop.classList.add("hidden"), 280);
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("nav-bag-btn").addEventListener("click", openCheckoutDrawer);
+    document.getElementById("mobile-bag-btn").addEventListener("click", openCheckoutDrawer);
+    document.getElementById("bar-proceed-btn").addEventListener("click", openCheckoutDrawer);
+    document.getElementById("checkout-close-btn").addEventListener("click", closeCheckoutDrawer);
+    checkoutBackdrop.addEventListener("click", closeCheckoutDrawer);
+    document.getElementById("empty-browse-btn").addEventListener("click", () => {
+      closeCheckoutDrawer();
+      document.getElementById("services").scrollIntoView({ behavior: "smooth" });
+    });
+
+    function renderCheckoutDrawerItems() {
+      const emptyEl = document.getElementById("checkout-empty");
+      const contentEl = document.getElementById("checkout-content");
+      const listEl = document.getElementById("drawer-items-list");
+
+      if (bag.length === 0) {
+        emptyEl.classList.remove("hidden");
+        contentEl.classList.add("hidden");
+        return;
+      }
+
+      emptyEl.classList.add("hidden");
+      contentEl.classList.remove("hidden");
+
+      const totalMins = bag.reduce((sum, i) => sum + i.duration, 0);
+      const totalPrice = bag.reduce((sum, i) => sum + i.price, 0);
+
+      document.getElementById("drawer-summary-meta").textContent = `${bag.length} item(s) • ${formatDuration(totalMins)}`;
+      document.getElementById("drawer-total-price").textContent = formatINR(totalPrice);
+
+      listEl.innerHTML = bag.map(item => `
+        <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-white border border-espresso/10">
+          <div>
+            <p class="text-sm font-semibold text-espresso">${item.name}</p>
+            <p class="text-xs text-charcoal/75">${formatDuration(item.duration)} &bull; ${formatINR(item.price)}</p>
+          </div>
+          <button type="button" data-remove-id="${item.id}" aria-label="Remove ${item.name}" class="remove-bag-btn w-9 h-9 rounded-full bg-alabaster text-charcoal hover:bg-espresso hover:text-alabaster flex items-center justify-center text-sm font-bold cursor-pointer">×</button>
+        </div>
+      `).join("");
+
+      listEl.querySelectorAll(".remove-bag-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          bag = bag.filter(i => i.id !== btn.dataset.removeId);
+          syncBagUI();
+        });
+      });
+    }
+
+    // Guest Pills
+    document.querySelectorAll(".guest-pill").forEach(btn => {
+      btn.addEventListener("click", () => setGuestSelection(btn.dataset.guests));
+    });
+
+    // Next 14 Days Date Pills & Time Slots
+    function initDateAndTimePickers() {
+      const rail = document.getElementById("date-pills-rail");
+      const days = [];
+      const now = new Date();
+
+      for (let i = 0; i < 14; i++) {
+        const d = new Date(now);
+        d.setDate(now.getDate() + i);
+        let label = d.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
+        if (i === 0) label = "Today, " + d.toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+        else if (i === 1) label = "Tomorrow, " + d.toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+        days.push(label);
+      }
+
+      selectedDateLabel = days[0];
+      rail.innerHTML = days.map((lbl, idx) => `
+        <button type="button" data-date="${lbl}" class="date-pill ${idx === 0 ? 'active' : ''} shrink-0 min-h-[44px] px-4 rounded-xl border border-espresso/15 bg-white text-xs font-medium text-espresso cursor-pointer">
+          ${lbl}
+        </button>
+      `).join("");
+
+      rail.querySelectorAll(".date-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          rail.querySelectorAll(".date-pill").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          selectedDateLabel = btn.dataset.date;
+        });
+      });
+
+      const timeGrid = document.getElementById("time-pills-grid");
+      timeGrid.innerHTML = TIME_SLOTS.map((slot, idx) => `
+        <button type="button" data-time="${slot}" class="time-pill ${idx === 0 ? 'active' : ''} min-h-[44px] rounded-xl border border-espresso/15 bg-white text-xs font-medium text-espresso cursor-pointer">
+          ${slot}
+        </button>
+      `).join("");
+
+      timeGrid.querySelectorAll(".time-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          timeGrid.querySelectorAll(".time-pill").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          selectedTimeSlot = btn.dataset.time;
+        });
+      });
+    }
+
+    // Confirm Appointment Submission
+    const checkoutError = document.getElementById("checkout-error");
+    document.getElementById("checkout-form").addEventListener("submit", e => {
+      e.preventDefault();
+      checkoutError.classList.add("hidden");
+
+      const name = document.getElementById("co-name").value.trim();
+      const phone = document.getElementById("co-phone").value.trim();
+      const note = document.getElementById("co-note").value.trim();
+
+      if (name.length < 2) {
+        checkoutError.textContent = "Please enter your full name.";
+        checkoutError.classList.remove("hidden");
+        return;
+      }
+      if (phone.replace(/\D/g, "").length < 10) {
+        checkoutError.textContent = "Please enter a valid 10-digit phone number.";
+        checkoutError.classList.remove("hidden");
+        return;
+      }
+
+      const booking = {
+        id: "#IFS-" + Math.floor(1000 + Math.random() * 9000),
+        name,
+        phone,
+        note,
+        guests: selectedGuests,
+        date: selectedDateLabel,
+        time: selectedTimeSlot,
+        services: [...bag],
+        totalDuration: bag.reduce((s, i) => s + i.duration, 0),
+        totalPrice: bag.reduce((s, i) => s + i.price, 0),
+        status: "Confirmed — Pay at Salon"
+      };
+
+      const saved = loadSavedBookings();
+      saved.unshift(booking);
+      saveBookings(saved);
+
+      // Clear bag & form
+      bag = [];
+      document.getElementById("checkout-form").reset();
+      syncBagUI();
+      closeCheckoutDrawer();
+
+      // Show Confirmed Appointment Pass Modal
+      document.getElementById("pass-id").textContent = booking.id;
+      document.getElementById("pass-name").textContent = `${booking.name} (${booking.phone})`;
+      document.getElementById("pass-guests").textContent = booking.guests;
+      document.getElementById("pass-datetime").textContent = `${booking.date} • ${booking.time}`;
+      document.getElementById("pass-services").innerHTML = booking.services.map(s => `<li>• ${s.name} (${formatINR(s.price)})</li>`).join("");
+      document.getElementById("pass-total").textContent = formatINR(booking.totalPrice);
+
+      document.getElementById("pass-modal").classList.remove("hidden");
+    });
+
+    document.getElementById("pass-done-btn").addEventListener("click", () => {
+      document.getElementById("pass-modal").classList.add("hidden");
+    });
+    document.getElementById("pass-view-all-btn").addEventListener("click", () => {
+      document.getElementById("pass-modal").classList.add("hidden");
+      openMyBookingsModal();
+    });
+
+    // --- 4. MY BOOKINGS MODAL ---
+    const mbModal = document.getElementById("my-bookings-modal");
+    const mbList = document.getElementById("mb-list");
+
+    function renderMyBookings() {
+      const saved = loadSavedBookings();
+      if (saved.length === 0) {
+        mbList.innerHTML = `
+          <div class="text-center py-10 space-y-3">
+            <p class="font-serif text-2xl font-semibold text-espresso">No Saved Bookings Yet</p>
+            <p class="text-sm text-charcoal/80">Your confirmed salon appointment passes will appear here.</p>
+            <button type="button" id="mb-book-now-btn" class="min-h-[44px] px-6 rounded-full bg-espresso text-alabaster text-xs font-semibold cursor-pointer">Browse Services</button>
+          </div>
+        `;
+        document.getElementById("mb-book-now-btn").addEventListener("click", () => {
+          mbModal.classList.add("hidden");
+          document.getElementById("services").scrollIntoView({ behavior: "smooth" });
+        });
+        return;
+      }
+
+      mbList.innerHTML = saved.map(rec => `
+        <div class="bg-white rounded-2xl p-4 border border-espresso/10 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-espresso">${rec.id}</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-sage-light text-sage text-[10px] font-bold uppercase">${rec.status}</span>
+          </div>
+          <p class="text-sm font-bold text-espresso">${rec.date} at ${rec.time} &bull; ${rec.guests}</p>
+          <ul class="text-xs text-charcoal/80 space-y-0.5">
+            ${rec.services.map(s => `<li>• ${s.name} (${formatINR(s.price)})</li>`).join("")}
+          </ul>
+          <div class="pt-2 border-t border-espresso/10 flex items-center justify-between">
+            <span class="font-serif text-lg font-bold text-espresso">${formatINR(rec.totalPrice)}</span>
+            <button type="button" data-cancel-id="${rec.id}" class="cancel-rec-btn text-xs font-semibold text-red-700 hover:underline cursor-pointer">Cancel Booking</button>
+          </div>
+        </div>
+      `).join("");
+
+      mbList.querySelectorAll(".cancel-rec-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const updated = loadSavedBookings().filter(r => r.id !== btn.dataset.cancelId);
+          saveBookings(updated);
+          renderMyBookings();
+        });
+      });
+    }
+
+    function openMyBookingsModal() {
+      renderMyBookings();
+      mbModal.classList.remove("hidden");
+    }
+
+    document.getElementById("nav-my-bookings-btn").addEventListener("click", openMyBookingsModal);
+    document.getElementById("footer-my-bookings-btn").addEventListener("click", openMyBookingsModal);
+    document.getElementById("drawer-my-bookings-btn").addEventListener("click", () => {
+      closeNavDrawer();
+      openMyBookingsModal();
+    });
+    document.getElementById("mb-close-btn").addEventListener("click", () => mbModal.classList.add("hidden"));
+    mbModal.addEventListener("click", e => { if (e.target === mbModal) mbModal.classList.add("hidden"); });
+
+    // --- 5. GALLERY & LIGHTBOX ---
+    const galleryGrid = document.getElementById("gallery-grid");
+    const lightbox = document.getElementById("lightbox");
+
+    function renderGallery() {
+      galleryGrid.innerHTML = GALLERY.map((item, idx) => `
+        <button type="button" data-idx="${idx}" class="gal-card group relative aspect-[4/5] rounded-2xl sm:rounded-3xl overflow-hidden salon-fallback border border-espresso/10 text-left cursor-pointer">
+          <img src="${item.img}" alt="${item.caption}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.style.display='none'" />
+          <div class="absolute inset-0 bg-gradient-to-t from-espresso/80 via-transparent to-transparent"></div>
+          <div class="absolute bottom-3 left-3 right-3 text-alabaster">
+            <p class="font-serif text-sm sm:text-base leading-snug">${item.caption}</p>
+          </div>
+        </button>
+      `).join("");
+
+      galleryGrid.querySelectorAll(".gal-card").forEach(card => {
+        card.addEventListener("click", () => {
+          lbIndex = Number(card.dataset.idx);
+          updateLightbox();
+          lightbox.classList.remove("hidden");
+          document.body.style.overflow = "hidden";
+        });
+      });
+    }
+
+    function updateLightbox() {
+      const item = GALLERY[lbIndex];
+      document.getElementById("lb-img").src = item.img;
+      document.getElementById("lb-img").alt = item.caption;
+      document.getElementById("lb-counter").textContent = `${lbIndex + 1} / ${GALLERY.length}`;
+      document.getElementById("lb-caption").textContent = item.caption;
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-next").addEventListener("click", () => { lbIndex = (lbIndex + 1) % GALLERY.length; updateLightbox(); });
+    document.getElementById("lb-prev").addEventListener("click", () => { lbIndex = (lbIndex - 1 + GALLERY.length) % GALLERY.length; updateLightbox(); });
+    lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", e => {
+      if (lightbox.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") { lbIndex = (lbIndex + 1) % GALLERY.length; updateLightbox(); }
+      if (e.key === "ArrowLeft") { lbIndex = (lbIndex - 1 + GALLERY.length) % GALLERY.length; updateLightbox(); }
+    });
+
+    // --- 6. INLINE FOOTER CALLBACK FORM ---
+    document.getElementById("callback-form").addEventListener("submit", e => {
+      e.preventDefault();
+      const cbName = document.getElementById("cb-name").value.trim();
+      const cbPhone = document.getElementById("cb-phone").value.trim();
+      const cbTime = document.getElementById("cb-time").value;
+      const cbError = document.getElementById("cb-error");
+
+      if (cbName.length < 2 || cbPhone.replace(/\D/g, "").length < 10) {
+        cbError.classList.remove("hidden");
+        return;
+      }
+
+      cbError.classList.add("hidden");
+      const ref = "#IFS-CB" + Math.floor(100 + Math.random() * 900);
+      document.getElementById("callback-form").classList.add("hidden");
+      document.getElementById("cb-success-text").textContent = `Ref ${ref}: Thank you, ${cbName}! Our Bhopal reception desk will call you on ${cbPhone} during your preferred slot (${cbTime}).`;
+      document.getElementById("cb-success").classList.remove("hidden");
+    });
+
+    // --- INIT ---
+    document.getElementById("year").textContent = new Date().getFullYear();
+    initDateAndTimePickers();
+    renderServices();
+    renderGallery();
+    updateBookingsBadges();
+  </script>
+</body>
+</html>
